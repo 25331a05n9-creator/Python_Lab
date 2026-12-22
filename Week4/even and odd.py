@@ -1,5 +1,5 @@
-print("25331A05N9")
 # to print even and odd
+print("25331A05N9")
 n=int(input("enter a number:"))
 even=0
 odd=0
