@@ -1,5 +1,4 @@
 print("25331A05N9")
-print("power of number:",x)
 # to print even and odd
 n=int(input("enter a number:"))
 even=0
